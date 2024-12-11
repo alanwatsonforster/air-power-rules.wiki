@@ -1,15 +1,65 @@
 # Sighting Range
 
-- Trucks: 12
-- Infantry: 6
-- Armor: 12
-- EWR: 12
-- FCR: 12
-- KS-12: 18
-- S-60: 12
-- SA-2: 18
-- ZPU-1: 12
-- ZPU-4: 12
-- CCU: 12
-- ZU-23: 12
-- M-38: 12
+- Range 6:
+  - Infantry
+  - FAC team
+  - MANPADS team
+- Range 12:
+  - Trucks
+  - Jeeps
+  - Armor
+  - EWR
+  - FCR
+  - S-60
+  - ZPU-1
+  - ZPU-4
+  - CCU
+  - ZU-23
+  - M-38
+  - Crotale
+  - Rapier
+  - Roland
+  - Chaparral
+  - ADATS
+  - Avenger
+  - Tracked Rapier
+  - I Hawk
+  - Patriot
+  - SPADA
+  - SA-11
+  - SA-8
+  - SA-6
+  - SA-4
+  - SA-13
+  - .50 cal
+  - Bofors
+  - Gepard
+  - RH-202
+  - BOFI (?)
+  - OLK-35
+  - AMX-30
+  - PH-M3
+  - M163
+  - M-167
+  - Blazer
+  - Gemag
+  - ZSU-23-4
+  - CZ-M53
+  - ZPU-2
+  - DShK-38
+  - ZSU-30
+  - Sampan  
+- Range 18:
+  - KS-12
+  - SA-2
+  - Hanger (AS)
+  - Train Locomotive
+  - Train Cars
+  - Building
+- Range 24:
+  - Bridge
+  - Fuel Dump (POL)
+  - Large Building
+  - Hanger (TSOH)
+  - Building (TSOH)
+
