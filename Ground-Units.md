@@ -63,3 +63,17 @@
   - Hanger (TSOH)
   - Building (TSOH)
 
+# AAA
+
+- ZPU-1
+  - Light
+  - Defensive Strength 3
+  - 2 3 5
+  - 3 2 1
+  - 6 1 -
+- ZU-23
+  - Light
+  - Defensive Strength 3
+  - 2 5 8
+  - 4 3 2
+  - 9 2 - 
